@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>USIU-A Event Booking Dashboard</title>
+    <link rel="stylesheet" href="stylend.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo"><img src="usiu-logo.png" alt="USIU-A Logo"></a>
+            <ul class="nav-links">
+                <li><a href="#events">Events</a></li>
+                <li><a href="#register">Register</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="header">
+        <h1>Event Booking Dashboard</h1>
+        <p>Register for upcoming university events and secure your spot</p>
+    </div>
+
+    <div class="events-container">
+        <div class="content-section">
+            <h2 class="section-title">Upcoming Events</h2>
+            
+            <div class="highlight-box">
+                 Don't miss out! Register early to secure your spot at these exciting university events.
+            </div>
+            
+            <div class="event-table-container" id="events">
+                <table class="event-table">
+                    <thead>
+                        <tr>
+                            <th>Event Name</th>
+                            <th>Date</th>
+                            <th>Venue</th>
+                            <th>Slots Available</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="eventsTableBody">
+                        <!-- Events will be populated by JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+
+            <div id="messages"></div>
+
+            <form id="registrationForm" class="registration-form" id="register">
+                <h3>Event Registration Form</h3>
+                
+                <div class="form-group">
+                    <label for="studentName">Full Name:</label>
+                    <input type="text" id="studentName" name="studentName" required 
+                           placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="studentId">Student ID:</label>
+                    <input type="text" id="studentId" name="studentId" required 
+                           placeholder="Enter your student ID (e.g., USI001234)" pattern="USI\d{6}">
+                </div>
+
+                <div class="form-group">
+                    <label for="selectedEvent">Select Event:</label>
+                    <select id="selectedEvent" name="selectedEvent" required>
+                        <option value="">Choose an event</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Register for Event</button>
+            </form>
+
+            <div id="confirmationMessage"></div>
+        </div>
+    </div>
+
+    <div class="footer" id="contact">
+        <div class="footer-content">
+            <h3>United States International University - Africa</h3>
+            <p>&copy; 2025 USIU-A. All rights reserved.</p>
+            <div class="footer-links">
+                <a href="https://www.facebook.com/USIUAFRICA/" aria-label="Facebook">Facebook</a>
+           
+                <a href="https://www.instagram.com/usiuafrica/" aria-label="Instagram">Instagram</a>
+                <a href="https://ke.linkedin.com/school/united-states-international-university-africa/" aria-label="LinkedIn">LinkedIn</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
